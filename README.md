@@ -111,10 +111,7 @@ already reads your input, you do not need this package.
 both are built on the legacy `Date`, so a Temporal value handed in and taken back out
 comes home at millisecond precision.
 
-**temporal-fmt** — the closest neighbour, and a bigger library: it also works directly on
-Temporal values, and it *adds* locale-aware tokens (`MMMM`, `EEEE`), duration formatting
-and relative time, backed by `Intl`. Pick it when you want one library that does human
-text too.
+**temporal-fmt** — the closest neighbour, and the deepest one: it works directly on Temporal values like this package does, but goes further — locale-aware tokens (`MMMM`, `EEEE`) backed by `Intl`, duration formatting, relative time, recurrence rules, business calendars, time zone utilities, and a CLI, all under one package (subpath imports like `temporal-fmt/format` let a bundler pull in only what you use). Pick it when you want one library that covers the whole surface, from machine timestamps to human-facing text.
 
 **temporal-format-parse** — pick this one when the input is **machine-written and fixed**,
 and you want the smallest, strictest thing that reads it. Numeric tokens only, no `Intl`,
